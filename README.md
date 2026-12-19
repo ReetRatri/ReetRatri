@@ -10,10 +10,11 @@
 
 ### 🛠️ Tech stack
 
-- **Backend:** Python · Django · Django REST Framework · Flask · SQLite / SQL · Uvicorn (ASGI)
-- **Frontend:** HTML · CSS · JavaScript
+- **Backend:** Python · Django · Django REST Framework · Flask · SQLite / SQL / Postgress · Uvicorn (ASGI)
+- **Frontend:** HTML · CSS · JavaScript . react 
 - **eLearning:** Articulate Rise 360 · Adapt Learning (plugins) · SCORM / xAPI
 - **Tools:** Git & GitHub · Postman · python-docx · BeautifulSoup · Windows Task Scheduler automation
+- **GenAI:** LLM . LANGCHAIN . RAG
 
 ---
 
